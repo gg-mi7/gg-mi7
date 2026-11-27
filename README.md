@@ -1,46 +1,33 @@
-## Building in public
+ <div align="center">
 
-<div align="center">
+<img src="./assets/identity.svg" width="900" alt="Animated Mi7 identity" />
 
-# Mr. Green
+<br><br>
 
-> Technical founder
+<img src="./assets/contributions.svg" width="900" alt="Animated GitHub contributions" />
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=gg-mi7&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166496432%3Fu%3Df143cb1029d02702dad5f62d04ac8986ea720529%26v%3D4" alt="gg-mi7 hero visual" />
-</p>
+<br><br>
+
+<img src="./assets/signal.svg" width="900" alt="GitHub profile statistics and language stack" />
+
+<br><br>
+
+<a href="https://github.com/gg-mi7">
+<img src="https://img.shields.io/badge/GITHUB-4387ff?style=for-the-badge&logo=github&logoColor=dcfff7&labelColor=071416" alt="GitHub" />
+</a>
+
+<a href="https://github.com/gg-mi7?tab=repositories">
+<img src="https://img.shields.io/badge/REPOSITORIES-43ead3?style=for-the-badge&labelColor=071416" alt="Repositories" />
+</a>
+
+<br>
+
+<sub><strong>GG-MI7</strong> · animated GitHub profile · powered by live GitHub data</sub>
 
 </div>
 
-## The point of view
+---
 
-> Building useful things and learning in public.
+### Deploy this style
 
-- 👥 **0** followers · **0** following
-
-*Small, useful work over vague claims.*
-
-## Products and proof
-
-<table>
-<tr><td width="32%"><b><a href="https://github.com/gg-mi7/NecoScripts">NecoScripts</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Lua · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/gg-mi7/sumshittydrawingappig">sumshittydrawingappig</a></b></td><td>A selected project from this GitHub profile.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/gg-mi7/NecoArchie">NecoArchie</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Shell · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/gg-mi7/HostArchy">HostArchy</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Shell · 0 stars</sub></td></tr>
-</table>
-
-## Momentum
-
-<table>
-<tr><td align="center"><b>28</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>54</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Start a conversation
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=gg-mi7&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166496432%3Fu%3Df143cb1029d02702dad5f62d04ac8986ea720529%26v%3D4" alt="gg-mi7 social visual" />
-</p>
-
-<a href="https://github.com/gg-mi7">GitHub</a>
-
-<p align="center"><sub>Mr. Green · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+Follow [SETUP.md](./SETUP.md) to customize your identity, animate your name, connect your GitHub data, and enable automatic daily updates.
