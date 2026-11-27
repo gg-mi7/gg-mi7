@@ -1,39 +1,46 @@
-# Hi there, I'm mi7 (aka gg) 👋
+## Building in public
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&lines=Go+Fuck+Yourself+Please)](https://git.io/typing-svg)
----
-Welcome to my GitHub! I'm a passionate developer with a love for creating cool projects, exploring new technologies, and solving problems. Here, you'll find my work on various projects, including websites, apps (not clearly), and more.
+<div align="center">
 
-## 🧑‍💻 About Me
-- 🔭 I’m currently working on **Neco-Ware GG**.
-- 😎 here you can check out my [guns.lol](https://guns.lol/mi7) and [fakecrime.bio](https://fakecrime.bio/mi7)
-- 🌱 I’m learning **HTML and CSS**.
-- 💬 Ask me about **C#, Roblox, WinForms, and Game Modding**.
-- 📫 How to reach me: You can contact me on [Discord](https://discord.gg/jHMhSpdcxm) or at [My Email](mailto:ryzyka.greenguy@gmail.com)
-- 🤝 Member & Founder of NecoTeam
+# Mr. Green
 
-## 🚀 Projects
+> Technical founder
 
-### [Neco-Ware](https://neco-ware.vercel.app)
-ass executor, not even released, dont use it lmao
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=gg-mi7&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166496432%3Fu%3Df143cb1029d02702dad5f62d04ac8986ea720529%26v%3D4" alt="gg-mi7 hero visual" />
+</p>
 
-### [NecoGPT](https://neco-ware.vercel.app)
-ass AI Assistant for Neco-Ware GG, goofy release, dont use it lolz
+</div>
 
-## 📂 Sum Goofy Shit I Use
-- **Languages**: C#, Lua, python
-- **Frameworks & Tools**: WinForms, Guna2UI, Roblox Studio
-- **Other Tools**: Git, GitHub, Visual Studio
+## The point of view
 
-## 🌐 Fuck with me
-- [Discord](https://discord.gg/jHMhSpdcxm)
-- [Email](mailto:ryzyka.greenguy@gmail.com)
-- [Neco-Ware Website](https://neco-ware.vercel.app)
+> Building useful things and learning in public.
 
-also check out these cool things that i stole from other readme.md files
+- 👥 **0** followers · **0** following
 
-![gg.mi7](https://github-readme-stats.vercel.app/api?username=gg-mi7&show_icons=true&theme=tokyonight&hide=["issues"])
+*Small, useful work over vague claims.*
 
-![gg.mi7](https://github-readme-stats.vercel.app/api/top-langs?username=gg-mi7&show_icons=true&theme=tokyonight&layout=compact)
+## Products and proof
 
-anyways bye bye now
+<table>
+<tr><td width="32%"><b><a href="https://github.com/gg-mi7/NecoScripts">NecoScripts</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Lua · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/gg-mi7/sumshittydrawingappig">sumshittydrawingappig</a></b></td><td>A selected project from this GitHub profile.<br/><sub>HTML · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/gg-mi7/NecoArchie">NecoArchie</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Shell · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/gg-mi7/HostArchy">HostArchy</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Shell · 0 stars</sub></td></tr>
+</table>
+
+## Momentum
+
+<table>
+<tr><td align="center"><b>28</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>54</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Start a conversation
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=gg-mi7&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166496432%3Fu%3Df143cb1029d02702dad5f62d04ac8986ea720529%26v%3D4" alt="gg-mi7 social visual" />
+</p>
+
+<a href="https://github.com/gg-mi7">GitHub</a>
+
+<p align="center"><sub>Mr. Green · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
